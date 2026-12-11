@@ -1,26 +1,39 @@
-# PLP Data Analytics Career Portfolio
+# Data Analytics Career Pack – Nambafu Penina
 
 ## About Me
-I am a Data Analytics learner passionate about using data to solve real-world problems and support better decision-making.
+I am an accounting professional transitioning into Data Analytics. I hold a Diploma in Accounting and Finance and have practical experience in accounting, administration, record management and financial operations.
 
-## Skills
-- Python
-- SQL
-- Excel
-- Data Cleaning
-- Data Analysis
-- Data Visualization
+I have completed the Power Learn Project Data Analytics programme, where I developed practical skills in data cleaning, analysis, SQL, Python and data visualisation.
+
+## Technical Skills
+- Python (Pandas, NumPy)
+- SQL and SQLite
+- Microsoft Excel
+- Data Cleaning and Data Analysis
+- Exploratory Data Analysis (EDA)
+- Customer Segmentation (RFM)
 - Statistical Analysis
-- GitHub and Google Colab
+- Google Colab and Jupyter Notebook
 
-## My Data Analytics Projects
-This portfolio showcases my learning journey and practical projects completed during the Power Learn Project (PLP) Data Analytics programme.
+## Data Analytics Projects
 
-## Career Goals
-My goal is to become a skilled Data Analyst who uses data-driven insights to solve business and community challenges.
+### PesaPap Customer Activity, Retention and Growth Analytics
+**Tools:** Python, Pandas, SQL, SQLite, SciPy and Google Colab.
 
-## Contact
-GitHub: Penny-07-dev
+- Cleaned customer and transaction datasets, removing 30 duplicate transaction records and retaining 30,000 clean transactions.
+- Conducted RFM customer segmentation to identify Champions, Loyal Customers, Regular Customers and At Risk customers.
+- Analysed customer activity, retention and acquisition channels.
+- Applied a Chi-square statistical test to investigate the relationship between acquisition channel and customer activity.
 
-LinkedIn: To be added.
+**Project repository:**  
+https://github.com/Penny-07-dev/plp-capstone-b-nambafu-penina
+
+## Professional Links
+- **GitHub Profile:** https://github.com/Penny-07-dev
+- **LinkedIn Profile:** https://www.linkedin.com/in/nambafu-penina-1a3a2426a
+- **LinkedIn Capstone Post:** https://lnkd.in/p/dQMie4uj
+
+## Career Goal
+To grow as a Data Analyst by combining my accounting background with practical analytical and technical skills to support data-driven decision-making.
+
 
